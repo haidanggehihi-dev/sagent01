@@ -707,57 +707,36 @@ svg.ic {
 .flow-pill.first { background: var(--blue); color: #fff; border-color: transparent; }
 .flow-arrow { color: var(--blue); font-weight: 600; font-size: 14px; }
 
-/* ================= 04. NỘI DUNG ĐA NGÀNH (NOTION GALLERY VIEW) ================= */
+/* ================= 04. NỘI DUNG ĐA NGÀNH (NOTION COMPACT CARDS) ================= */
 .gallery-4 {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
+  gap: 12px;
 }
 .g-card {
   border: 1px solid var(--line);
   border-radius: var(--r-md);
-  overflow: hidden;
   background: #fff;
   text-decoration: none;
+  padding: 15px 15px 13px;
   display: flex;
   flex-direction: column;
-  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  justify-content: space-between;
+  gap: 12px;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
-.g-card:hover { box-shadow: var(--sh-hover); transform: translateY(-2px); }
-.g-card-media {
-  position: relative;
-  aspect-ratio: 4 / 5;
-  background: var(--sidebar);
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-}
-.g-card-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.g-card-ext {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  width: 26px;
-  height: 26px;
-  border-radius: var(--r-xs);
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid var(--line);
-  display: grid;
-  place-items: center;
-  color: var(--ink);
+.g-card:hover {
+  box-shadow: var(--sh-hover);
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
 }
 .g-card-body {
-  padding: 12px 13px 14px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  flex: 1;
+  gap: 7px;
 }
 .g-metric {
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 700;
   color: var(--ink);
   letter-spacing: -0.025em;
@@ -769,6 +748,18 @@ svg.ic {
   color: var(--muted);
 }
 .g-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+.g-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--blue-ink);
+}
+.g-link svg.ic { width: 13px; height: 13px; }
+.g-card:hover .g-link { text-decoration: underline; }
 
 /* ================= 05. TRƯỚC VÀ SAU KHI DỰNG ================= */
 .ba-grid {
@@ -1663,115 +1654,75 @@ svg.ic {
 
         <div class="gallery-4">
           <a class="g-card" href="https://www.youtube.com/shorts/J9R_SYc43JI" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/video-nha-khoa.jpg" alt="Video ngành nha khoa">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag blue">Nha khoa</span></div>
               <div class="g-metric">34,6tr <span>view</span></div>
               <p class="g-desc">Kênh lên 419K người đăng ký YouTube</p>
             </div>
+            <span class="g-link">Xem video <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@aravay.anw/video/7160661080107191578" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/kien-thuc-co.jpg" alt="Video ngành kiến thức">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag purple">Kiến thức</span></div>
               <div class="g-metric">7,9tr <span>view</span></div>
               <p class="g-desc">Kênh 191,9K người theo dõi TikTok</p>
             </div>
+            <span class="g-link">Xem video <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@haidang.anw/video/7404891316942851329" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/video-vit-co.jpg" alt="Video ngành đồ ăn">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag orange">Đồ ăn</span></div>
               <div class="g-metric">576K <span>view</span></div>
               <p class="g-desc">Review sản phẩm, 0đ quảng cáo</p>
             </div>
+            <span class="g-link">Xem video <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@qualametmoi28/video/7674471985140763924" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/bia-decor-ghe.jpg" alt="Video ngành nội thất">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag green">Nội thất</span></div>
               <div class="g-metric">170 <span>người hỏi mua</span></div>
               <p class="g-desc">Chuỗi 17 video, 0đ quảng cáo</p>
             </div>
+            <span class="g-link">Xem video <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@cengrouptuyendung.0" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/case-cen.jpg" alt="Video ngành tuyển dụng Cen Group">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag yellow">Tuyển dụng</span></div>
               <div class="g-metric">254K <span>view</span></div>
               <p class="g-desc">Cen Group · TB ~75K/video (16 video)</p>
             </div>
+            <span class="g-link">Xem kênh <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@thaytranduc" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/case-bds.jpg" alt="Kênh bất động sản Mr Trần Đức">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag blue">Bất động sản</span></div>
               <div class="g-metric">309K <span>follow</span></div>
               <p class="g-desc">Hỗ trợ kênh chuyên gia · 5M lượt thích</p>
             </div>
+            <span class="g-link">Xem kênh <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@_dsea__" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/case-nam.jpg" alt="Kênh chăm sóc nam">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag gray">Chăm sóc nam</span></div>
               <div class="g-metric">2,9tr <span>view / năm</span></div>
               <p class="g-desc">0đ quảng cáo · đỉnh 1,1tr view/video</p>
             </div>
+            <span class="g-link">Xem kênh <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
 
           <a class="g-card" href="https://www.tiktok.com/@dangvideodaily/video/7708054010405621013" target="_blank" rel="noopener">
-            <div class="g-card-media">
-              <img src="so-lieu/bang-chung/case-ai.jpg" alt="Kênh công nghệ và AI">
-              <span class="g-card-ext" aria-hidden="true">
-                <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
-            </div>
             <div class="g-card-body">
               <div><span class="tag purple">Công nghệ &amp; AI</span></div>
               <div class="g-metric">125K <span>view</span></div>
               <p class="g-desc">~1 tháng chuyển hướng · 70% tệp 25–44t</p>
             </div>
+            <span class="g-link">Xem video <svg class="ic" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></span>
           </a>
         </div>
 
