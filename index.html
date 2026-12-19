@@ -305,12 +305,28 @@ svg.ic {
   transition: background 0.1s ease, border-color 0.1s ease;
 }
 .btn:hover { background: var(--callout); }
+.btn:visited { color: var(--body); }
 .btn.ink { background: var(--ink); color: #fff; border-color: transparent; font-weight: 600; }
 .btn.ink:hover { background: #2f2e2b; }
+.btn.ink:visited { background: var(--ink); color: #fff; }
 .btn.blue { background: var(--blue); color: #fff; border-color: transparent; font-weight: 600; }
 .btn.blue:hover { background: var(--blue-hover); }
+.btn.blue:visited { background: var(--blue); color: #fff; }
+.btn.orange {
+  background: var(--orange);
+  color: #fff;
+  border-color: var(--orange);
+  font-weight: 600;
+  height: 36px;
+  padding: 0 15px;
+  font-size: 13.5px;
+  box-shadow: 0 2px 6px rgba(221, 91, 0, 0.22);
+}
+.btn.orange:visited, .btn.orange:active { background: var(--orange); color: #fff; border-color: var(--orange); }
+.btn.orange:hover { background: #c04d00; border-color: #c04d00; color: #fff; }
 .btn.ghost { border-color: transparent; background: transparent; color: var(--muted); padding: 0 8px; }
 .btn.ghost:hover { background: var(--hover); color: var(--ink); }
+.btn.ghost:visited { color: var(--muted); }
 .btn.sm { height: 26px; padding: 0 8px; font-size: 12px; }
 .btn.lg { height: 36px; padding: 0 15px; font-size: 13.5px; }
 
@@ -1477,7 +1493,7 @@ svg.ic {
               <tr>
                 <td class="cell-key">Chi phí</td>
                 <td class="cell-muted" data-label="Thuê nhân sự"><b>8-10tr</b> mỗi người mỗi tháng</td>
-                <td class="cell-strong" data-label="Sagent01">Từ <b>2,2tr</b>/bộ 3 video quảng cáo test, <b>2,7tr</b>/gói 12 video kênh, hoặc <b>3tr</b> tư vấn định hướng</td>
+                <td class="cell-strong" data-label="Sagent01">Từ <b>2,7tr</b>/gói 12 video kênh, <b>900k</b>/video quảng cáo lẻ, hoặc <b>3tr</b> tư vấn định hướng</td>
               </tr>
               <tr>
                 <td class="cell-key">Kinh nghiệm</td>
@@ -1521,7 +1537,7 @@ svg.ic {
             </svg>
             <h2 class="sec-title">Dịch vụ <span class="accent-o">và chi phí.</span></h2>
           </div>
-          <a class="btn" href="https://docs.google.com/spreadsheets/d/1qrfFngfr0HAEsnRVaaaCI4fxfQ4SebYhSlOa2yEE580/edit" target="_blank" rel="noopener">
+          <a class="btn orange" href="https://docs.google.com/spreadsheets/d/1qrfFngfr0HAEsnRVaaaCI4fxfQ4SebYhSlOa2yEE580/edit" target="_blank" rel="noopener">
             Xem bảng giá chi tiết ↗
           </a>
         </div>
@@ -1543,8 +1559,8 @@ svg.ic {
               </tr>
               <tr>
                 <td class="cell-key">Video quảng cáo chuyển đổi</td>
-                <td data-label="Nội dung">1 thông điệp · 3 biến thể test (dưới 3p): phân tích sản phẩm, viết 3 kịch bản để khách hàng quay theo 3 góc tiếp cận và dựng hoàn chỉnh có CTA (chỉ dựng: 1,1tr · lẻ: 900k/video).</td>
-                <td class="cell-price" data-label="Chi phí"><span class="price-badge highlight">2,2tr <i>/ 3 video</i></span></td>
+                <td data-label="Nội dung">Nhận lẻ (dưới 3p): phân tích sản phẩm, viết kịch bản kèm hướng dẫn quay và dựng hoàn chỉnh có CTA.</td>
+                <td class="cell-price" data-label="Chi phí"><span class="price-badge">900k <i>/ video</i></span></td>
               </tr>
               <tr>
                 <td class="cell-key">Tư vấn &amp; định hướng kênh</td>
